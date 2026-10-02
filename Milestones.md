@@ -1,6 +1,14 @@
 # Milestones
 
-Public milestones of the Brave Fencer Musashi (PlayStation, USA, SLUS-00726) native PC port. Public releases happen only when a milestone is met; everything in between is a private checkpoint build. Statuses here are honest: "verified" means a headless run on our test machines reached the point with no stop; "in progress" means code exists but the acceptance run has not passed; "not started" means exactly that. No game data or retail screenshots are published here.
+Milestones of the Brave Fencer Musashi (PlayStation, USA, SLUS-00726) PC port.
+Public releases mark selected improvements; they do not by themselves mean
+an entire milestone is complete. The current **r38 / bfm-r38-61c60516d**
+Linux preview improves forest visuals and includes tested inn save/Continue.
+Windows is pending. The runtime remains hybrid; fully native execution is
+not yet demonstrated. No game data or retail screenshots are published here.
+
+**Milestone 1 remains in progress.** Component tests and warp tests below
+are separate from its uninterrupted, no-cheat acceptance run.
 
 ## Milestone 1: Chapter 1 playable end to end, with saving
 
@@ -8,19 +16,32 @@ Public milestones of the Brave Fencer Musashi (PlayStation, USA, SLUS-00726) nat
 
 **Acceptance run.** One scripted, unattended run of the port from New Game to the Chapter 2 title card, headless, with the device trace checked against the port's own reference mode; a save at the inn during that run; a cold start that shows Continue and loads that save. Same build, no manual intervention.
 
-| Segment | Status (2026-09-30) | Notes |
+| Segment | Status (2026-10-02, r38) | Notes |
 |---|---|---|
 | Boot, title, opening scene, player control | verified | Control is handed to the player by the game itself (test run 24). |
 | Spiral Tower (Lumina) | in progress | Rooms reachable and stable in warp tests; the retail-path run through the tower is not yet done. |
-| Grillin' Village and shops | in progress | Village and the shop interiors (toy shop, bakery and others) run; verified by warp tests in r30, not yet on the retail path. |
-| Somnolent Forest | in progress | Forest rooms stable in warp tests; the 3D view can go black for a while with the HUD still drawn. |
+| Grillin' Village and shops | in progress | r38 village checks passed. Earlier r30 shop warp tests are historical evidence; the full retail-path run is still pending. |
+| Somnolent Forest | in progress | r38 fixes the reproduced dark-frame issue: all three tested 647-present forest windows had zero dark frames. Broader progression remains unverified. |
 | Twinpeak Entrance | in progress | Reachable in warp tests. |
 | Steamwood and the Steam Knight | in progress | Steamwood rooms stable in warp tests; the boss fight has not been run. |
-| Memory card save/load, Continue | not started | The port currently reports no memory card; a virtual 128 KiB card image is the next piece of work. |
+| Memory card save/load, Continue | component checks passed; full route pending | A 128 KiB virtual card, isolated inn save and cold Continue passed for the r38 runtime; the card hash stayed unchanged after Continue. This does not complete the end-to-end acceptance run. |
 | Chapter 2 title card | not started | |
 
 **Next marker after Milestone 1:** the Water Crest rescued (Twinpeak).
 
+## Release and native-execution limits
+
+r38 retains the known later attract stop at `800495ec`. Headless checks
+used null audio; full graphics/audio fidelity and every room remain
+unverified. A useful playable slice with the CPU interpreter disabled and
+zero fallback is still required for the native-conversion milestone.
+
+See [Dev Menu](Dev-Menu) for the actual r38 warp/cheat/options list and
+[setup](https://github.com/Blizz127/brave-fencer-musashi-decomp-port/blob/main/docs/SETUP.md)
+for platform status and save locations.
+
 ## Changelog
+
+- 2026-10-02: Public r38 published for Linux. Forest matrix and packed-coordinate fixes qualified; inn save/cold Continue completed. Dev-menu documentation corrected to F8/Select+Start, 29 destinations, and no available area-finish actions. Windows remains outstanding; no Windows game build or runtime qualification yet.
 
 - 2026-09-30: Milestone 1 defined and confirmed. Current private checkpoint: r30 (dev menu with 29 verified warps, village shops fixed, full-speed device epoch from r29). Memory card work scheduled next.
