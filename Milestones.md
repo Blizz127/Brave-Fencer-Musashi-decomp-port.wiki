@@ -4,8 +4,9 @@ Milestones of the Brave Fencer Musashi (PlayStation, USA, SLUS-00726) PC port.
 Public releases mark selected improvements; they do not by themselves mean
 an entire milestone is complete. The current **r38 / bfm-r38-61c60516d**
 Linux preview improves forest visuals and includes tested inn save/Continue.
-Windows is pending. The runtime remains hybrid; fully native execution is
-not yet demonstrated. No game data or retail screenshots are published here.
+A Windows x64 test build (Wine-validated only) is in the
+[bfm-r41-3634893fe](https://github.com/Blizz127/brave-fencer-musashi-decomp-port/releases/tag/bfm-r41-3634893fe) prerelease. The runtime remains hybrid; fully
+native execution is not yet demonstrated. No game data or retail screenshots are published here.
 
 **Milestone 1 remains in progress.** Component tests and warp tests below
 are separate from its uninterrupted, no-cheat acceptance run.
@@ -41,6 +42,8 @@ See [Dev Menu](Dev-Menu) for the actual r38 warp/cheat/options list and
 for platform status and save locations.
 
 ## Changelog
+
+- 2026-10-05: Release [bfm-r41-3634893fe](https://github.com/Blizz127/brave-fencer-musashi-decomp-port/releases/tag/bfm-r41-3634893fe) published as a test prerelease with a Windows x64 build (`bfm-r44-c427ee546-windows-x64.zip`, own-code native lane equal to Linux r41, validated under Wine only, not on real Windows) and the Linux r41 test build. Both are hybrid: 585/623 functions admitted to the native lane, the rest on the CPU interpreter.
 
 - 2026-10-02: Public r38 published for Linux. Forest matrix and packed-coordinate fixes qualified; inn save/cold Continue completed. Dev-menu documentation corrected to F8/Select+Start, 29 destinations, and no available area-finish actions. Windows remains outstanding; no Windows game build or runtime qualification yet.
 

@@ -6,8 +6,10 @@ menu and input code. [Release download](https://github.com/Blizz127/brave-fencer
 · [Setup, controls and save locations](https://github.com/Blizz127/brave-fencer-musashi-decomp-port/blob/main/docs/SETUP.md)
 · [Milestones](Milestones)
 
-Linux is the available package. Windows remains pending; these controls
-have not been qualified on a Windows game build.
+This page was checked against the Linux r38 package. A Windows x64 test build
+is now available in [bfm-r41-3634893fe](https://github.com/Blizz127/brave-fencer-musashi-decomp-port/releases/tag/bfm-r41-3634893fe). Its README says the controls
+and the dev menu work as in the Linux build, but this page has not been
+re-checked on it, and it is Wine-validated only.
 
 ## Open and navigate
 
